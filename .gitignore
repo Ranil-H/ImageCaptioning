@@ -1,0 +1,6 @@
+handout.tar.gz
+beheaded_inception3.py
+/data/captions_tokenized.json
+/data/image_codes.npy
+/data/old_captions_tokenized.json
+/__pycache__
