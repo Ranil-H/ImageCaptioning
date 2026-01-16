@@ -4,3 +4,5 @@ beheaded_inception3.py
 /data/image_codes.npy
 /data/old_captions_tokenized.json
 /__pycache__
+/data
+caption_net_model.pth
